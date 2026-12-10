@@ -45,16 +45,13 @@ for row in rows:
 
     link=get_attr(row, ".//td[contains (@class, 'tad-weather-table__city-cell')]//a[@href]", "href")
     
-
     country=get_text(row, ".//td[contains (@class, 'tad-weather-table__country-cell')]"
     )
 
-    conditions=get_text(row, ".//span[contains (@class,'tad-weather-table__conditions-text')]"
+    conditions=get_attr(row, ".//td[contains(@class, 'tad-weather-table__icon-cell')]"
+    "//div[@data-tooltip]", "data-tooltip"
     )
-        # row, ".//td[@class, 'tad-weather-table__condition-cell']"
-        # "/div[@class='tad-weather-table__condition-cell-content']"
-    #     ".//span[@class, 'tad-weather-table__conditions-text']"
-    # )
+
 
     temp=get_text(row, ".//td[contains (@class, 'tad-weather-table__temperature-cell')]"
     )
@@ -64,7 +61,6 @@ for row in rows:
 
     time=get_text(row, ".//td[contains (@class, 'tad-weather-table__time-cell')]"
     )
-
     
     dict_all={"City": city,
             "Country": country,
@@ -83,7 +79,7 @@ df = pd.DataFrame(results)
 print (df.head())
 print (df.shape)
 
-
+##Initial, before cleaning, scraping results
 df.to_csv("weather_data.csv", index=False, header=True)
 
 driver.quit()
