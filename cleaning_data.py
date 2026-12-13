@@ -1,4 +1,5 @@
 import pandas as pd
+import sqlite3
 
 mf=pd.read_csv("weather_data.csv")
 df=mf.copy()
@@ -58,3 +59,13 @@ df["temp_c"]=((df["temp_f"]-32)*5/9).round(1)
 print (df["temp_c"].head(5))
 
 ##for the future convenience of SQL I decided to rename columns with all lower characters. I also added a column with temperature in Celcius. 
+
+
+conn= sqlite3.connect("weather_scraping.db")
+df.to_sql("weather", conn, if_exists="replace", index=False)
+result = pd.read_sql_query("SELECT * FROM weather", conn)
+print(result)
+
+conn.close()
+
+##Created a SQL database with cleaned data
