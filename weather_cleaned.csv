@@ -1,0 +1,134 @@
+city,country,conditions,temp_f,wind,time,link,temp_c
+Acapulco,Mexico,Clear. Warm,82,0,Wed 9:08 pm,https://www.timeanddate.com/weather/mexico/acapulco,27.8
+Adak,USA,Light rain. Fog,34,31,Wed 5:08 pm,https://www.timeanddate.com/weather/usa/adak,1.1
+Aguascalientes,Mexico,Clear. Refreshingly cool,61,6,Wed 9:08 pm,https://www.timeanddate.com/weather/mexico/aguascalientes,16.1
+Albuquerque,USA,Clear. Quite cool,43,5,Wed 8:08 pm,https://www.timeanddate.com/weather/usa/albuquerque,6.1
+Alert,Canada,Frigid,6,34,Wed 10:08 pm,https://www.timeanddate.com/weather/canada/alert,-14.4
+Anchorage,USA,Clear. Cold,23,5,Wed 6:08 pm,https://www.timeanddate.com/weather/usa/anchorage,-5.0
+Atlanta,USA,Fog. Cool,50,0,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/atlanta,10.0
+Augusta,USA,Clear. Chilly,32,0,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/augusta,0.0
+Austin,USA,Clear. Cool,52,0,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/austin,11.1
+Baker Lake,Canada,Clear. Extremely cold,-13,7,Wed 9:08 pm,https://www.timeanddate.com/weather/canada/baker-lake,-25.0
+Baltimore,USA,Mostly cloudy. Chilly,40,0,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/baltimore,4.4
+Basse-Terre (Guadeloupe),Guadeloupe,Clear. Warm,79,8,Wed 11:08 pm,https://www.timeanddate.com/weather/guadeloupe/basse-terre,26.1
+Basseterre (St. Kitts),Saint Kitts and Nevis,Passing clouds. Warm,81,14,Wed 11:08 pm,https://www.timeanddate.com/weather/saint-kitts-and-nevis/basseterre,27.2
+Belmopan,Belize,Passing clouds. Warm,81,4,Wed 9:08 pm,https://www.timeanddate.com/weather/belize/belmopan,27.2
+Billings,USA,Passing clouds. Quite cool,43,15,Wed 8:08 pm,https://www.timeanddate.com/weather/usa/billings,6.1
+Bismarck,USA,Clear. Chilly,33,9,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/bismarck,0.6
+Blanc-Sablon,Canada,Light snow. Overcast,27,49,Wed 11:08 pm,https://www.timeanddate.com/weather/canada/blanc-sablon,-2.8
+Boise,USA,Passing clouds. Cool,47,6,Wed 8:08 pm,https://www.timeanddate.com/weather/usa/boise,8.3
+Boston,USA,Clear. Quite cool,42,10,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/boston,5.6
+Bridgetown,Barbados,Passing clouds. Warm,81,25,Wed 11:08 pm,https://www.timeanddate.com/weather/barbados/bridgetown,27.2
+Calgary,Canada,Passing clouds. Chilly,34,7,Wed 9:08 pm,https://www.timeanddate.com/weather/canada/calgary,1.1
+Cancún,Mexico,Passing clouds. Warm,77,0,Wed 10:08 pm,https://www.timeanddate.com/weather/mexico/cancun,25.0
+Castries,Saint Lucia,Passing clouds. Warm,82,6,Wed 11:08 pm,https://www.timeanddate.com/weather/saint-lucia/castries,27.8
+Charleston,USA,Mostly cloudy. Quite cool,43,0,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/charleston-wv,6.1
+Cheyenne,USA,Clear. Chilly,34,15,Wed 8:08 pm,https://www.timeanddate.com/weather/usa/cheyenne,1.1
+Chibougamau,Canada,Overcast. Cold,21,6,Wed 10:08 pm,https://www.timeanddate.com/weather/canada/chibougamau,-6.1
+Chicago,USA,Clear. Chilly,40,6,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/chicago,4.4
+Columbia,USA,Light rain. Fog,49,0,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/columbia,9.4
+Columbus,USA,Overcast. Quite cool,43,5,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/columbus,6.1
+Concord,USA,Passing clouds. Chilly,35,0,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/concord,1.7
+Coral Harbour,Canada,Passing clouds. Extremely cold,-15,12,Wed 10:08 pm,https://www.timeanddate.com/weather/canada/coral-harbour,-26.1
+Dallas,USA,Clear. Cool,54,0,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/dallas,12.2
+Denver,USA,Passing clouds. Chilly,33,7,Wed 8:08 pm,https://www.timeanddate.com/weather/usa/denver,0.6
+Des Moines,USA,Mostly cloudy. Chilly,40,10,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/des-moines,4.4
+Detroit,USA,Passing clouds. Chilly,38,6,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/detroit,3.3
+Dover,USA,Clear. Quite cool,44,0,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/dover,6.7
+Edmonton,Canada,Passing clouds. Chilly,32,10,Wed 9:08 pm,https://www.timeanddate.com/weather/canada/edmonton,0.0
+Eureka,Canada,Light snow. Overcast,-11,5,Wed 10:08 pm,https://www.timeanddate.com/weather/canada/eureka,-23.9
+Fairbanks,USA,Light snow. Ice fog,4,0,Wed 6:08 pm,https://www.timeanddate.com/weather/usa/fairbanks,-15.6
+Fort-de-France,Martinique,Rain. Partly cloudy,79,9,Wed 11:08 pm,https://www.timeanddate.com/weather/martinique/fort-de-france,26.1
+George Town,Cayman Islands,Clear. Warm,81,7,Wed 10:08 pm,https://www.timeanddate.com/weather/cayman-islands/george-town,27.2
+Grise Fiord,Canada,Light snow. Partly cloudy,3,0,Wed 10:08 pm,https://www.timeanddate.com/weather/canada/grise-fiord,-16.1
+Guadalajara,Mexico,Clear. Cool,59,3,Wed 9:08 pm,https://www.timeanddate.com/weather/mexico/guadalajara,15.0
+Guatemala City,Guatemala,Clear. Mild,64,12,Wed 9:08 pm,https://www.timeanddate.com/weather/guatemala/guatemala-city,17.8
+Hagåtña,Guam,Scattered clouds. Warm,84,34,Thu 1:08 pm,https://www.timeanddate.com/weather/guam/hagatna,28.9
+Halifax,Canada,Clear. Chilly,28,14,Wed 11:08 pm,https://www.timeanddate.com/weather/canada/halifax,-2.2
+Hamilton,Bermuda,Scattered showers. Partly cloudy,68,7,Wed 11:08 pm,https://www.timeanddate.com/weather/bermuda/hamilton,20.0
+Happy Valley-Goose Bay,Canada,Snow flurries. Partly cloudy,23,22,Wed 11:08 pm,https://www.timeanddate.com/weather/canada/happy-valley-goose-bay,-5.0
+Hartford,USA,Clear. Chilly,33,0,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/hartford,0.6
+Havana,Cuba,Passing clouds. Mild,70,1,Wed 11:08 pm,https://www.timeanddate.com/weather/cuba/havana,21.1
+Hermosillo,Mexico,Clear. Mild,68,3,Wed 8:08 pm,https://www.timeanddate.com/weather/mexico/hermosillo,20.0
+Honolulu,USA,Light rain. Broken clouds,78,20,Wed 5:08 pm,https://www.timeanddate.com/weather/usa/honolulu,25.6
+Houston,USA,Passing clouds. Cool,53,5,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/houston,11.7
+Indianapolis,USA,Passing clouds. Quite cool,41,0,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/indianapolis,5.0
+Inuvik,Canada,Light snow. Broken clouds,7,0,Wed 9:08 pm,https://www.timeanddate.com/weather/canada/inuvik,-13.9
+Jackson,USA,Passing clouds. Cool,46,0,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/jackson,7.8
+Juneau,USA,Light snow. Fog,33,9,Wed 6:08 pm,https://www.timeanddate.com/weather/usa/juneau,0.6
+Kansas City,USA,Passing clouds. Cool,50,13,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/kansas-city,10.0
+Kingston,Jamaica,Warm,86,11,Wed 10:08 pm,https://www.timeanddate.com/weather/jamaica/kingston,30.0
+Kingstown,Saint Vincent and Grenadines,Passing clouds. Warm,81,23,Wed 11:08 pm,https://www.timeanddate.com/weather/saint-vincent-and-grenadines/kingstown,27.2
+Knoxville,USA,Light rain. Fog,47,3,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/knoxville,8.3
+Kuujjuaq,Canada,Light snow. Mostly cloudy,32,13,Wed 10:08 pm,https://www.timeanddate.com/weather/canada/kuujjuaq,0.0
+Las Vegas,USA,Sunny. Refreshingly cool,62,0,Wed 7:08 pm,https://www.timeanddate.com/weather/usa/las-vegas,16.7
+Lincoln,USA,Light rain. Overcast,44,22,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/lincoln,6.7
+Little Rock,USA,Clear. Cool,48,7,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/little-rock,8.9
+Los Angeles,USA,Clear. Mild,67,0,Wed 7:08 pm,https://www.timeanddate.com/weather/usa/los-angeles,19.4
+Louisville,USA,Passing clouds. Quite cool,44,0,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/louisville,6.7
+Madison,USA,Passing clouds. Chilly,36,6,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/madison,2.2
+Managua,Nicaragua,Passing clouds. Warm,82,9,Wed 9:08 pm,https://www.timeanddate.com/weather/nicaragua/managua,27.8
+Mary's Harbour,Canada,Passing clouds. Cold,21,10,Wed 11:38 pm,https://www.timeanddate.com/weather/canada/mary-s-harbour,-6.1
+Mazatlan,Mexico,Passing clouds. Mild,68,0,Wed 8:08 pm,https://www.timeanddate.com/weather/mexico/mazatlan,20.0
+Mexicali,Mexico,Clear. Refreshingly cool,61,3,Wed 7:08 pm,https://www.timeanddate.com/weather/mexico/mexicali,16.1
+Mexico City,Mexico,Clear. Mild,64,8,Wed 9:08 pm,https://www.timeanddate.com/weather/mexico/mexico-city,17.8
+Miami,USA,Passing clouds. Warm,78,5,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/miami,25.6
+Midland,USA,Clear. Cool,48,6,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/midland,8.9
+Milwaukee,USA,Clear. Chilly,34,6,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/milwaukee,1.1
+Minneapolis,USA,Overcast. Chilly,39,11,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/minneapolis,3.9
+Montgomery,USA,Overcast. Cool,54,3,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/montgomery,12.2
+Montpelier,USA,Overcast. Chilly,31,0,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/montpelier,-0.6
+Montréal,Canada,Passing clouds. Chilly,36,5,Wed 10:08 pm,https://www.timeanddate.com/weather/canada/montreal,2.2
+Nashville,USA,Passing clouds. Cool,46,5,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/nashville,7.8
+Nassau,Bahamas,Passing clouds. Warm,79,5,Wed 10:08 pm,https://www.timeanddate.com/weather/bahamas/nassau,26.1
+New Orleans,USA,Passing clouds. Cool,56,9,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/new-orleans,13.3
+New York,USA,Clear. Cool,46,,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/new-york,7.8
+Newark,USA,Passing clouds. Quite cool,43,6,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/newark,6.1
+Oklahoma City,USA,Passing clouds. Quite cool,44,9,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/oklahoma-city,6.7
+Orlando,USA,Mostly cloudy. Mild,69,7,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/orlando,20.6
+Ottawa,Canada,Clear. Chilly,28,7,Wed 10:08 pm,https://www.timeanddate.com/weather/canada/ottawa,-2.2
+Panama,Panama,Passing clouds. Warm,82,8,Wed 10:08 pm,https://www.timeanddate.com/weather/panama/panama,27.8
+Pensacola,USA,Light rain. Overcast,53,6,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/pensacola,11.7
+Philadelphia,USA,Mostly cloudy. Quite cool,43,0,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/philadelphia,6.1
+Phoenix,USA,Clear. Refreshingly cool,61,3,Wed 8:08 pm,https://www.timeanddate.com/weather/usa/phoenix,16.1
+Pond Inlet,Canada,Light snow. Mostly cloudy,5,7,Wed 10:08 pm,https://www.timeanddate.com/weather/canada/pond-inlet,-15.0
+Port-au-Prince,Haiti,Passing clouds. Warm,81,9,Wed 10:08 pm,https://www.timeanddate.com/weather/haiti/port-au-prince,27.2
+Portland,USA,Passing clouds. Cool,57,7,Wed 7:08 pm,https://www.timeanddate.com/weather/usa/portland-or,13.9
+Providence,USA,Passing clouds. Chilly,37,5,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/providence,2.8
+Québec,Canada,Passing clouds. Chilly,28,13,Wed 10:08 pm,https://www.timeanddate.com/weather/canada/quebec,-2.2
+Raleigh,USA,Light rain. Overcast,47,6,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/raleigh,8.3
+Rapid City,USA,Clear. Chilly,30,10,Wed 8:08 pm,https://www.timeanddate.com/weather/usa/rapid-city,-1.1
+Regina,Canada,Clear. Cold,23,12,Wed 9:08 pm,https://www.timeanddate.com/weather/canada/regina,-5.0
+Resolute Bay,Canada,Snow flurries. Overcast,-2,6,Wed 9:08 pm,https://www.timeanddate.com/weather/canada/resolute,-18.9
+Richmond,USA,Mostly cloudy. Quite cool,43,3,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/richmond,6.1
+Roseau,Dominica,Passing clouds. Warm,79,12,Wed 11:08 pm,https://www.timeanddate.com/weather/dominica/roseau,26.1
+Sacramento,USA,Fog. Quite cool,42,3,Wed 7:08 pm,https://www.timeanddate.com/weather/usa/sacramento,5.6
+Saint George's,Grenada,Passing clouds. Warm,81,14,Wed 11:08 pm,https://www.timeanddate.com/weather/grenada/saint-georges,27.2
+Saint John (New Brunswick),Canada,Clear. Chilly,27,7,Wed 11:08 pm,https://www.timeanddate.com/weather/canada/saint-john,-2.8
+Saint John's (Antigua),Antigua and Barbuda,Passing clouds. Warm,79,10,Wed 11:08 pm,https://www.timeanddate.com/weather/antigua-and-barbuda/saint-johns,26.1
+Saint Paul,USA,Mostly cloudy. Chilly,38,6,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/st-paul,3.3
+Salem,USA,Mostly cloudy. Cool,56,6,Wed 7:08 pm,https://www.timeanddate.com/weather/usa/salem,13.3
+Salt Lake City,USA,Passing clouds. Chilly,40,5,Wed 8:08 pm,https://www.timeanddate.com/weather/usa/salt-lake-city,4.4
+San Diego,USA,Clear. Mild,67,0,Wed 7:08 pm,https://www.timeanddate.com/weather/usa/san-diego,19.4
+San Francisco,USA,Passing clouds. Cool,56,8,Wed 7:08 pm,https://www.timeanddate.com/weather/usa/san-francisco,13.3
+San Jose (Costa Rica),Costa Rica,Passing clouds. Mild,73,15,Wed 9:08 pm,https://www.timeanddate.com/weather/costa-rica/san-jose,22.8
+San Jose (US-CA),USA,Passing clouds. Refreshingly cool,57,3,Wed 7:08 pm,https://www.timeanddate.com/weather/usa/san-jose,13.9
+San Juan,Puerto Rico,Partly cloudy. Warm,80,9,Wed 11:08 pm,https://www.timeanddate.com/weather/puerto-rico/san-juan,26.7
+San Salvador,El Salvador,Passing clouds. Warm,81,6,Wed 9:08 pm,https://www.timeanddate.com/weather/el-salvador/san-salvador,27.2
+Santo Domingo,Dominican Republic,Passing clouds. Warm,82,7,Wed 11:08 pm,https://www.timeanddate.com/weather/dominican-republic/santo-domingo,27.8
+Seattle,USA,Passing clouds. Cool,54,7,Wed 7:08 pm,https://www.timeanddate.com/weather/usa/seattle,12.2
+Sioux Falls,USA,Overcast. Chilly,40,15,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/sioux-falls,4.4
+St. John's (Newfoundland),Canada,Clear. Chilly,32,10,Wed 11:38 pm,https://www.timeanddate.com/weather/canada/st-johns,0.0
+St. Louis,USA,Passing clouds. Quite cool,44,5,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/st-louis,6.7
+Tegucigalpa,Honduras,Passing clouds. Mild,70,3,Wed 9:08 pm,https://www.timeanddate.com/weather/honduras/tegucigalpa,21.1
+Tijuana,Mexico,Clear. Mild,63,0,Wed 7:08 pm,https://www.timeanddate.com/weather/mexico/tijuana,17.2
+Topeka,USA,Clear. Cool,46,8,Wed 9:08 pm,https://www.timeanddate.com/weather/usa/topeka,7.8
+Toronto,Canada,Passing clouds. Chilly,37,3,Wed 10:08 pm,https://www.timeanddate.com/weather/canada/toronto,2.8
+Unalaska,USA,Scattered clouds. Chilly,32,6,Wed 6:08 pm,https://www.timeanddate.com/weather/usa/unalaska,0.0
+Vancouver,Canada,Light rain. Mostly cloudy,52,17,Wed 8:08 pm,https://www.timeanddate.com/weather/canada/vancouver,11.1
+Veracruz,Mexico,Mostly cloudy. Warm,77,13,Wed 9:08 pm,https://www.timeanddate.com/weather/mexico/veracruz,25.0
+Wake Island,US Minor Outlying Islands,More clouds than sun. Warm,82,15,Thu 3:08 pm,https://www.timeanddate.com/weather/us-minor/wake-island,27.8
+Washington DC,USA,Passing clouds. Cool,46,0,Wed 10:08 pm,https://www.timeanddate.com/weather/usa/washington-dc,7.8
+Whitehorse,Canada,Light snow. Ice fog,25,7,Wed 8:08 pm,https://www.timeanddate.com/weather/canada/whitehorse,-3.9
+Winnipeg,Canada,Chilly,36,3,Wed 10:08 pm,https://www.timeanddate.com/weather/canada/winnipeg,2.2
+Yellowknife,Canada,Light snow. Low clouds,9,5,Wed 9:08 pm,https://www.timeanddate.com/weather/canada/yellowknife,-12.8
