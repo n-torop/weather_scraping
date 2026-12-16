@@ -91,9 +91,9 @@ print(cursor.fetchall())
 
 ##Checking duplicates: None was found.
 
-# cursor.execute("""SELECT city, temp_c FROM weather WHERE temp_c >25 ORDER BY temp_c DESC""")
-# for column in cursor.fetchall():
-#     print(column)
+cursor.execute("""SELECT city, temp_c FROM weather WHERE temp_c >25 ORDER BY temp_c DESC""")
+for column in cursor.fetchall():
+    print(column)
 
 ###Fetch temperature records and the respective cities where temperature in C is more than 25 (i.e. warm and the  warmest ones). Sort in descending order. 
 
@@ -134,11 +134,4 @@ conn.close()
 
 
 df.to_csv("weather_cleaned.csv", index=False)
-
 ##Created a csv with cleaned data
-
-
-# with sqlite3.connect(db_path) as conn:
-#     conn.execute("PRAGMA foreign_keys = 1")
-
-#     cursor=conn.cursor()

@@ -1,0 +1,12 @@
+
+
+[client]
+toolbarMode = "developer"
+
+[theme]
+base = "dark"
+primaryColor = "#62031c"
+backgroundColor = "#1E1E1E"
+secondaryBackgroundColor = "#252526"
+textColor = "#D4D4D4"
+font = "monospace"
