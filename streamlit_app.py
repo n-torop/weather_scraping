@@ -71,11 +71,30 @@ filtered_df = filtered_df[
 ]
 
 
+
 ##DF
 st.subheader(f"Showing Temperature in {unit}")
 
 
 st.dataframe(filtered_df, column_order=("city", "country",  'conditions', temp_column, 'wind'), width=1500, height=400)
 
+country_avg = (filtered_df.groupby("country")[[temp_column, 'temp_c']].mean().reset_index())
+country_avg["temp_category"] = country_avg[temp_column].apply(
+    lambda x: "Cold" if x < 20 else "Warm"
+)
+fig = px.bar(
+    country_avg,
+    x="country",
+    y=temp_column, 
+    color="temp_category",
+    color_discrete_map={
+        "Cold": "#467BCB",
+        "Warm": "#9C250D"
+    },
+    labels={"contry": "Countries", temp_column: "Temperature"},
+    title="Average Temperature by Country"
+
+)
+st.plotly_chart(fig, use_container_width=True)
 
 
